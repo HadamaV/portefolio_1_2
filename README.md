@@ -1,0 +1,1 @@
+# portefolio_1_2
